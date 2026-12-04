@@ -1,7 +1,8 @@
 let choiceIndex;
 
 function getComputerChoice() {
-    return choiceIndex = Math.floor(Math.random() * 3)
+    choiceIndex = Math.floor(Math.random() * 3);
+    return choiceIndex;
 }
 
-console.log(getComputerChoice())
+console.log(getComputerChoice());
