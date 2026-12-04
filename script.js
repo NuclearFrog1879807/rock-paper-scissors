@@ -1,8 +1,9 @@
-let choiceIndex;
+let computerChoiceIndex;
+let playerChoiceIndex;
 
 function getComputerChoice() {
-    choiceIndex = Math.floor(Math.random() * 3);
-    switch(choiceIndex) {
+    computerChoiceIndex = Math.floor(Math.random() * 3);
+    switch(computerChoiceIndex) {
         case 0:
             return "Rock";
         case 1:
@@ -12,4 +13,21 @@ function getComputerChoice() {
     }
 }
 
-console.log(getComputerChoice());
+function getPlayerChoice() {
+    playerChoiceIndex = prompt("Enter your choice (Rock, Paper, or Scissors):");
+    playerChoiceIndex = playerChoiceIndex.toLowerCase();
+    switch(playerChoiceIndex) {
+        case "rock":
+            return "Rock";
+        case "paper":
+            return "Paper";
+        case "scissors":
+            return "Scissors";
+        default:
+            alert("Invalid choice. Please try again.");
+            return getPlayerChoice();
+    }
+}
+
+let computerChoice = getComputerChoice();
+let playerChoice = getPlayerChoice();
