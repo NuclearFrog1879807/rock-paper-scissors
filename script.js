@@ -1,6 +1,9 @@
 let computerChoiceIndex;
 let playerChoiceIndex;
 
+let computerScore = 0;
+let playerScore = 0;
+
 function getComputerChoice() {
     computerChoiceIndex = Math.floor(Math.random() * 3);
     switch(computerChoiceIndex) {
